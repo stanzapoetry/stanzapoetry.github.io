@@ -124,6 +124,9 @@ footer {
 <h2>Reminders</h2>
 <p>Reminders are scheduled on your phone and are not sent from a server. A reminder may quote a line of your own writing back to you; that text does not leave your phone.</p>
 
+<h2>Friend notifications</h2>
+<p>If you use Friends and allow notifications, Stanza's server notifies you when a friend asks, answers, or nudges you. To do that it stores a device token, an identifier Apple issues for your phone. Notifications go through Apple's push service and contain only your friend's username and a stock phrase, never anything from a poem. Signing out removes the token.</p>
+
 <h2>Reading</h2>
 <p>The Read tab links to the Poetry Foundation and the Academy of American Poets. Those pages open in a browser inside the app, and their own privacy policies apply to them. Stanza remembers, on your phone only, which of the two you opened each day.</p>
 
@@ -142,12 +145,13 @@ footer {
 <ul>
 <li>Supabase hosts the database and handles sign-in sessions.</li>
 <li>Apple and Google confirm who you are when you sign in.</li>
+<li>Apple's push notification service delivers friend notifications.</li>
 <li>Google Drive holds your copies, if you turn that on.</li>
 <li>Apple's TestFlight distributes the beta and collects any feedback and crash reports you choose to send.</li>
 </ul>
 
 <h2>Deleting your data</h2>
-<p>Signing out removes your account from the phone but keeps the backup. To delete your account and everything stored with it (poems, earlier versions, days written, settings, username, friends and friend streaks), write to <a href="mailto:stanza.poetry.app@gmail.com">stanza.poetry.app@gmail.com</a> from the address you signed in with. Copies in your own Google Drive are yours and are not deleted. Deleting your account from inside the app is planned.</p>
+<p>Signing out removes your account from the phone but keeps the backup. To delete your account and everything stored with it (poems, earlier versions, days written, settings, username, friends, friend streaks and device tokens), write to <a href="mailto:stanza.poetry.app@gmail.com">stanza.poetry.app@gmail.com</a> from the address you signed in with. Copies in your own Google Drive are yours and are not deleted. Deleting your account from inside the app is planned.</p>
 
 <h2>Children</h2>
 <p>Stanza is not directed to children under 13, and does not knowingly collect information from them.</p>
