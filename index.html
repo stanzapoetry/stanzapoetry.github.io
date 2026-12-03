@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stanza: Write a Poem a Day</title>
+<meta name="description" content="Stanza is an iPhone app for writing one poem a day.">
+<style>
+:root {
+  --paper: #f6f1e7;
+  --ink: #1e1a16;
+  --quiet: #6b6259;
+  --rule: #ddd3c2;
+  --accent: #8b2f2a;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #15130f;
+    --ink: #ede6d8;
+    --quiet: #a39a8c;
+    --rule: #2e2a23;
+    --accent: #d0675e;
+  }
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+  font-size: 19px;
+  line-height: 1.6;
+}
+main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 64px 24px 96px;
+}
+.mark {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+.mark span {
+  display: block;
+  height: 5px;
+  border-radius: 3px;
+  background: var(--accent);
+}
+h1 {
+  font-size: 40px;
+  line-height: 1.15;
+  font-weight: 400;
+  margin: 0 0 8px;
+}
+h2 {
+  font-size: 25px;
+  font-weight: 400;
+  margin: 44px 0 8px;
+}
+p,
+ul {
+  margin: 0 0 16px;
+}
+ul {
+  padding-left: 22px;
+}
+li {
+  margin-bottom: 6px;
+}
+a {
+  color: var(--accent);
+}
+.lede {
+  font-size: 22px;
+  font-style: italic;
+  color: var(--quiet);
+  margin-bottom: 28px;
+}
+.meta {
+  font-family: -apple-system, system-ui, sans-serif;
+  font-size: 14px;
+  color: var(--quiet);
+}
+footer {
+  margin-top: 56px;
+  padding-top: 20px;
+  border-top: 1px solid var(--rule);
+}
+</style>
+</head>
+<body>
+<main>
+<div class="mark" aria-hidden="true"><span style="width:100%"></span><span style="width:62%"></span><span style="width:66%;margin-left:34%"></span><span style="width:46%"></span></div>
+<h1>Stanza</h1>
+<p class="lede">Write a poem a day.</p>
+
+<p>Stanza is an iPhone app for a daily writing habit. It opens on a blank page. Write today’s poem, and the day is kept.</p>
+
+<ul>
+<li>A page that keeps your line breaks, indents and spacing exactly as you set them.</li>
+<li>Three prompts each day, for when the page is too quiet.</li>
+<li>A streak, and reminders that point you at a prompt.</li>
+<li>Two poems to read each day, chosen by the Poetry Foundation and the Academy of American Poets.</li>
+<li>Friends, if you want them: see who wrote today and keep a streak together. Friends never see your poems.</li>
+</ul>
+
+<p>Your poems are saved on your phone. Signing in with Apple or Google is optional; it backs them up and restores them on a new phone. With Google you can also keep a copy of each poem as a Google Doc in your own Drive.</p>
+
+<h2>Beta</h2>
+<p>Stanza is in beta on TestFlight. To report a problem or send a thought, take a screenshot in the app and choose Share Beta Feedback, or write to <a href="mailto:stanza.poetry.app@gmail.com">stanza.poetry.app@gmail.com</a>.</p>
+
+<h2>Common questions</h2>
+<p><strong>Do I need an account?</strong> No. Without one, everything stays on your phone.</p>
+<p><strong>Can anyone read my poems?</strong> No one else in the app can, including friends. See the <a href="privacy/">privacy policy</a> for exactly what is stored and where.</p>
+<p><strong>How do I delete my account?</strong> Write to <a href="mailto:stanza.poetry.app@gmail.com">stanza.poetry.app@gmail.com</a> from the address you signed in with, and your account and everything stored with it will be deleted.</p>
+
+<footer class="meta">
+<a href="privacy/">Privacy policy</a> · <a href="mailto:stanza.poetry.app@gmail.com">stanza.poetry.app@gmail.com</a>
+</footer>
+</main>
+</body>
+</html>
